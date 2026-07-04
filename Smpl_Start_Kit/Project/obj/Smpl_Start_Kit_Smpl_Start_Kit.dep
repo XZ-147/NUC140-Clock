@@ -1,0 +1,179 @@
+Dependencies for Project 'Smpl_Start_Kit', Target 'Smpl_Start_Kit': (DO NOT MODIFY !)
+F (..\CMSIS files\core_cm0.c)(0x4D26C7CA)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\core_cm0.o --omf_browse .\obj\core_cm0.crf --depend .\obj\core_cm0.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+F (..\CMSIS files\startup_NUC1xx.s)(0x4D26C7CA)(--cpu Cortex-M0 -g --16 --apcs=interwork -ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 524"--list .\lst\startup_nuc1xx.lst --xref -o .\obj\startup_nuc1xx.o --depend .\obj\startup_nuc1xx.d)
+F (..\CMSIS files\system_NUC1xx.c)(0x4D26C7CA)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\system_nuc1xx.o --omf_browse .\obj\system_nuc1xx.crf --depend .\obj\system_nuc1xx.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+F (..\Source files\Ascii_Table.C)(0x4D26C806)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\ascii_table.o --omf_browse .\obj\ascii_table.crf --depend .\obj\ascii_table.d)
+F (..\Source files\LCD_Driver.c)(0x4D26C806)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\lcd_driver.o --omf_browse .\obj\lcd_driver.crf --depend .\obj\lcd_driver.d)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSPI.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+I (..\Include\NUC1xx-LB_002\LCD_Driver.h)(0x4D26C7EA)
+F (..\Source files\Seven_Segment.c)(0x68F5FF01)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\seven_segment.o --omf_browse .\obj\seven_segment.crf --depend .\obj\seven_segment.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\NUC1xx-LB_002\Seven_Segment.h)(0x68A6B110)
+F (..\Source files\Smpl_Start_Kit.c)(0x68F5FF01)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\smpl_start_kit.o --omf_browse .\obj\smpl_start_kit.crf --depend .\obj\smpl_start_kit.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+I (..\Include\NUC1xx-LB_002\LCD_Driver.h)(0x4D26C7EA)
+I (..\Include\NUC1xx-LB_002\Seven_Segment.h)(0x68A6B110)
+I (..\Source files\KeyBoard.h)(0x689AF02E)
+I (..\Source files\func_logic.h)(0x68F5FF02)
+I (..\Source files\time.h)(0x68F5FF02)
+I (..\Source files\LED.h)(0x68F5FF02)
+I (..\Source files\Music.h)(0x68F5FF02)
+F (..\Source files\KeyBoard.c)(0x68F5FF01)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\keyboard.o --omf_browse .\obj\keyboard.crf --depend .\obj\keyboard.d)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\NUC1xx-LB_002\Seven_Segment.h)(0x68A6B110)
+I (..\Source files\time.h)(0x68F5FF02)
+I (..\Source files\func_logic.h)(0x68F5FF02)
+F (..\Source files\keyboard.h)(0x689AF02E)()
+F (..\Source files\time.c)(0x68F5FF03)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\time.o --omf_browse .\obj\time.crf --depend .\obj\time.d)
+I (..\Source files\time.h)(0x68F5FF02)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Source files\music.h)(0x68F5FF02)
+I (..\Source files\func_logic.h)(0x68F5FF02)
+I (..\Include\NUC1xx-LB_002\Seven_Segment.h)(0x68A6B110)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+F (..\Source files\time.h)(0x68F5FF02)()
+F (..\Source files\func_logic.c)(0x68F5FF03)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\func_logic.o --omf_browse .\obj\func_logic.crf --depend .\obj\func_logic.d)
+I (..\Source files\func_logic.h)(0x68F5FF02)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Source files\time.h)(0x68F5FF02)
+I (..\Include\NUC1xx-LB_002\seven_segment.h)(0x68A6B110)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+I (..\Source files\LED.h)(0x68F5FF02)
+I (..\Source files\Music.h)(0x68F5FF02)
+F (..\Source files\func_logic.h)(0x68F5FF02)()
+F (..\Source files\LED.c)(0x68F5FF03)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\led.o --omf_browse .\obj\led.crf --depend .\obj\led.d)
+I (..\Source files\LED.h)(0x68F5FF02)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver/DrvGPIO.h)(0x4D26C7EA)
+I (..\Include\Driver/DrvSYS.h)(0x4D26C7EA)
+F (..\Source files\LED.h)(0x68F5FF02)()
+F (..\Source files\Music.c)(0x68F5FF03)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\music.o --omf_browse .\obj\music.crf --depend .\obj\music.d)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Source files\Music.h)(0x68F5FF02)
+I (..\Source files\time.h)(0x68F5FF02)
+F (..\Source files\Music.h)(0x68F5FF02)()
+F (..\Library files\DrvGPIO.c)(0x4D26C804)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\drvgpio.o --omf_browse .\obj\drvgpio.crf --depend .\obj\drvgpio.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+F (..\Library files\DrvSPI.c)(0x4D26C804)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\drvspi.o --omf_browse .\obj\drvspi.crf --depend .\obj\drvspi.d)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSPI.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+F (..\Library files\DrvSYS.c)(0x4D26C806)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\drvsys.o --omf_browse .\obj\drvsys.crf --depend .\obj\drvsys.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+F (..\Library files\DrvUART.c)(0x4D26C806)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\drvuart.o --omf_browse .\obj\drvuart.crf --depend .\obj\drvuart.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvUART.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+F (..\Library files\DrvTIMER.c)(0x68CA7C62)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\drvtimer.o --omf_browse .\obj\drvtimer.crf --depend .\obj\drvtimer.d)
+I (..\Include\Driver\DrvTIMER.h)(0x4D26C7EA)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvGPIO.h)(0x4D26C7EA)
+F (..\Library files\DrvPWM.c)(0x4D26C804)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\drvpwm.o --omf_browse .\obj\drvpwm.crf --depend .\obj\drvpwm.d)
+I (..\Include\Driver\DrvPWM.h)(0x4D26C7EA)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
+I (..\Include\Driver\DrvSYS.h)(0x4D26C7EA)
+F (..\Library files\retarget.c)(0x4D26C806)(-c --cpu Cortex-M0 -g -O0 --apcs=interwork --split_sections -I .\ -I "..\CMSIS files" -I ..\Include -I ..\Include\Driver -I ..\Include\NUC1xx-LB_002-ID:\keil_v5\ARM\RV31\INC-ID:\keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="524"-o .\obj\retarget.o --omf_browse .\obj\retarget.crf --depend .\obj\retarget.d)
+I (D:\keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\CMSIS files\NUC1xx.h)(0x4D26C7CA)
+I (..\CMSIS files\core_cm0.h)(0x4D26C7CA)
+I (D:\keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\CMSIS files\system_NUC1xx.h)(0x4D26C7CA)
+I (..\Include\System\SysInfra.h)(0x4D26C7EA)
+I (..\Include\System\ModuleID.h)(0x4D26C7EA)
